@@ -16,11 +16,11 @@ base_images:
     namespace: edge-infrastructure
     tag: assisted-service
   assisted-test-infra:
-    name: ocm-2.15
+    name: backplane-5.2
     namespace: edge-infrastructure
     tag: assisted-test-infra
   assisted-test-infra-internal:
-    name: ocm-2.15
+    name: backplane-5.2
     namespace: edge-infrastructure
     tag: assisted-test-infra-internal
   dev-scripts:

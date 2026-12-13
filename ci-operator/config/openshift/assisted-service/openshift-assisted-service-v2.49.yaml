@@ -16,7 +16,7 @@ base_images:
     namespace: edge-infrastructure
     tag: assisted-installer-controller
   assisted-test-infra:
-    name: backplane-5.1
+    name: backplane-5.2
     namespace: edge-infrastructure
     tag: assisted-test-infra
   dev-scripts:
@@ -69,8 +69,7 @@ tests:
     test:
     - ref: assisted-baremetal-images-publish
 - as: lint
-  commands: export GOLANGCI_LINT_CACHE=/tmp/.cache && export GOPROXY=https://proxy.golang.org
-    && make lint
+  commands: export GOLANGCI_LINT_CACHE=/tmp/.cache && export GOPROXY=https://proxy.golang.org && make lint
   container:
     from: assisted-service-lint
 - as: unit-test
